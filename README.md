@@ -55,6 +55,17 @@ An Executor app that indexes and serves agent skills (`SKILL.md` directories and
 3. Enable the `sync` schedule (app scope) if you want automatic 15-minute background refreshes for public repositories, or run `skills.refresh` manually.
 4. Optionally link a GitHub personal access token on the app if you want to index private repositories.
 
+## Development & Testing
+
+Install dependencies and run the offline test suite with [Bun](https://bun.sh/):
+
+```bash
+bun install
+bun test
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for project layout, migration rules, and how changes flow to Executor, and [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
+
 ## License
 
 This project is released under the MIT License — see [LICENSE](LICENSE) for details. Copyright (c) 2026 Dipangshu Roy.

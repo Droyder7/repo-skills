@@ -2,6 +2,9 @@
   "name": "repo-skills",
   "private": true,
   "type": "module",
+  "scripts": {
+    "test": "bun test"
+  },
   "dependencies": {
     "apps": "0.0.1-beta.155",
     "react": "19.3.0",
